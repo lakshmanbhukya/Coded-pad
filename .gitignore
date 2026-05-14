@@ -1,0 +1,25 @@
+# Eclipse project files
+.settings/
+.classpath
+.project
+
+# Build output
+build/
+target/
+*.class
+*.war
+*.ear
+
+# Dependency JARs (commit only if not using a build tool)
+# src/main/webapp/WEB-INF/lib/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ
+.idea/
+*.iml
